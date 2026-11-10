@@ -5,7 +5,7 @@
     "model": "S60",
     "price": 42500,
     "year": 2004,
-    "mileage": 149000,
+    "mileage": 14900,
     "transmission": "Manuell",
     "fuel": "Bensin",
     "location": "",
@@ -40,22 +40,26 @@
     "condition": []
   },
   {
-    "id": "BPH361",
+    "id": "TRP633",
     "make": "Volvo",
-    "model": "V40",
-    "price": 46500,
-    "year": 2015,
-    "mileage": 26800,
+    "model": "V70",
+    "price": 32500,
+    "year": 2008,
+    "mileage": 28000,
     "transmission": "Manuell",
-    "fuel": "Diesel",
+    "fuel": "Bensin",
     "location": "Åtvidaberg",
     "color": "",
     "enginePower": "",
     "bodyType": "",
     "driveType": "",
-    "imagesCount": 4,
+    "imagesCount": 3,
     "equipment": [
-      "Nybesiktigad"
+      "Nybesiktigad",
+      "5-växlad",
+      "Dragkrok",
+      "Dubbdäck",
+      "Nyservad"
     ],
     "condition": []
   }
